@@ -10,7 +10,7 @@ import json
 
 st.title("ML-based Test Case Generator")
 
-# 1. Upload requirement file
+# 1. Upload requirement
 uploaded_file = st.file_uploader("Upload .docx file", type=["docx"])
 if uploaded_file is not None:
     doc = Document(uploaded_file)
